@@ -4,5 +4,7 @@
 
 # LOG2:Raytraced Phong Light Model
 ![Ray_traced_phong_light_model](https://github.com/rupak10987/Ray_tracing_from_scratch/blob/4a30f7b7984b7f68f537b9d7d71c411a3828523e/Output_images_at_different_dev_phase/phong_light_model_ray_traced.PNG)
+# LOG3: Specular Light Implementation
+![specular_light_implementation](https://github.com/rupak10987/Ray_tracing_from_scratch/blob/5c19a9a86c68eba8a2abc81a94281b69e0e55b76/Output_images_at_different_dev_phase/specular_light_implementation.PNG)
 
 

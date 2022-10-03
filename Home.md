@@ -9,3 +9,5 @@
 
 #LOG4: Shadow implementation
 ![Shadow implementation](https://github.com/rupak10987/Ray_tracing_from_scratch/blob/aa94f24a471919012133f6b05dfe54e977a35d64/Output_images_at_different_dev_phase/shadow_implementation.PNG)
+
+# LOG5:REFLECTIONS
